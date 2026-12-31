@@ -26,9 +26,9 @@ I'm [Bharvi Gondaliya](https://github.com/account), a fresher interested in back
  
 2. Start the backend server:
 
-  ```bash
-  python manage.py runserver
-  ```
+    ```bash
+    python manage.py runserver
+    ```
 3. Open the link in the browser:
 
    ```
