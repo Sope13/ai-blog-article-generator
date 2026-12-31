@@ -11,8 +11,8 @@ An app that accepts a YouTube video link to generate a ready to use blog article
 ## Languages/Frameworks used
 - Frontend: HTML
 - Backend: Django
--  Database: SQLite
--  AI Model: Gemini Helium (GenAI)
+- Database: SQLite
+- AI Model: Gemini Helium (GenAI)
 
 ## Author
 I'm [Bharvi Gondaliya](https://github.com/account), a fresher interested in backend development. This project is a hands-on practice from freeCodeCamp's step-wise [tutorial](https://youtu.be/ftKiHCDVwfA?si=GQ-tmqYInDq2OCGv) on backend development. It is one of the projects I have created during my learning journey. 
