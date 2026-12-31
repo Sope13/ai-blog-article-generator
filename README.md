@@ -15,7 +15,7 @@ An app that accepts a YouTube video link to generate a ready to use blog article
 -  AI Model: Gemini Helium (GenAI)
 
 ## Author
-I'm [Bharvi Gondaliya](https://github.com/account), a fresher interested in backend development 
+I'm [Bharvi Gondaliya](https://github.com/account), a fresher interested in backend development. This project is a hands-on practice from freeCodeCamp's step-wise [tutorial](https://youtu.be/ftKiHCDVwfA?si=GQ-tmqYInDq2OCGv) on backend development. It is one of the projects I have created during my learning journey. 
 
 ## How to Run It
 1. Clone the repository:
@@ -24,5 +24,14 @@ I'm [Bharvi Gondaliya](https://github.com/account), a fresher interested in back
    git clone https://github.com/Sope13/ai-blog-article-generator.git
    ```
  
-2. Open `index.html` in your browser. There is nothing to install.
+2. Start the backend server:
+
+  ```bash
+  python manage.py runserver
+  ```
+3. Open the link in the browser:
+
+   ```
+   http://127.0.0.1:8000/
+   ```
 
